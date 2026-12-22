@@ -1,8 +1,8 @@
 # 2027 软件开发校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的软件开发方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **115** 个，每天自动更新。
+最近 30 天企业官网新发布的软件开发方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **121** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>115</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_campus">锦鲤求职 · 软件开发校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>121</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_campus">锦鲤求职 · 软件开发校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/backend.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_software-engineer_campus">
@@ -30,13 +30,19 @@
 
 ## 目录
 
-- [后端开发](#后端开发)（95）
-- [前端/移动开发](#前端移动开发)（20）
+- [后端开发](#后端开发)（100）
+- [前端/移动开发](#前端移动开发)（21）
 
 ## 后端开发
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **澳柯玛** | **[开发工程师（OT方向）(J10627)](https://jinliqiuzhi.com/jobs/1218024.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 青岛 | 2026-12-21 | — |
+| **中国五洲工程设计集团** | **[工业软件数据分析与软件研发岗(J14325)](https://jinliqiuzhi.com/jobs/1217870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-21 | — |
+| **国药物流** | **[系统研发工程师](https://jinliqiuzhi.com/jobs/1217802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-21 | — |
+| ↳ | **[系统研发工程师](https://jinliqiuzhi.com/jobs/1217719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-21 | — |
+| **中远海运** | **[产品研发岗](https://jinliqiuzhi.com/jobs/1217288.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 广州 | 2026-12-21 | — |
+| ↳ | **[电子海图制图算法工程师](https://jinliqiuzhi.com/jobs/1217286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 广州、深圳 | 2026-12-21 | — |
 | **柏楚电子** | **[软件开发工程师(J10932)](https://jinliqiuzhi.com/jobs/1216244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-18 | — |
 | **中国天辰工程** | **[软件开发工程师(000736)](https://jinliqiuzhi.com/jobs/1215182.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 天津 | 2026-12-18 | — |
 | **九号公司** | **[助理全栈开发工程师](https://jinliqiuzhi.com/jobs/1215934.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-18 | — |
@@ -49,6 +55,7 @@
 | ↳ | **[技术研发工程师](https://jinliqiuzhi.com/jobs/1211173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-16 | — |
 | **航空工业计量所** | **[应用系统开发（JAVA）](https://jinliqiuzhi.com/jobs/1212072.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-16 | — |
 | **抖音集团** | **[后端研发工程师 - 番茄小说/红果短剧/番茄畅听](https://jinliqiuzhi.com/jobs/1211290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-16 | — |
+| **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-软件开发（后端开发）A000IL](https://jinliqiuzhi.com/jobs/1209275.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 宜宾 | 2026-12-15 | — |
 | **伊利** | **[伊利2027届校招-人力信息系统专训生（总部）](https://jinliqiuzhi.com/jobs/1208553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 呼和浩特 | 2026-12-15 | — |
 | **上海海隆软件** | **[软件开发工程师（2027届）](https://jinliqiuzhi.com/jobs/1210405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-15 | — |
 | **星纵数字** | **[开发工程师（全栈）(J12368)](https://jinliqiuzhi.com/jobs/1210956.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 厦门 | 2026-12-15 | — |
@@ -100,7 +107,6 @@
 | **河南省视博电子** | **[软件开发工程师](https://jinliqiuzhi.com/jobs/1188722.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 郑州 | 2026-12-01 | — |
 | **中国船舶第七一六研究所** | **[软件相关研发（北京）](https://jinliqiuzhi.com/jobs/1184526.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-30 | — |
 | ↳ | **[软件相关研发（连云港）](https://jinliqiuzhi.com/jobs/1184534.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 连云港 | 2026-11-30 | — |
-| **上海希夕智能科技** | **[机器人调度引擎与算法研发工程师](https://jinliqiuzhi.com/jobs/1183815.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 上海 | 2026-11-30 | — |
 | **中电金信数字科技集团** | **[初级全栈开发工程师](https://jinliqiuzhi.com/jobs/1182838.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-30 | — |
 | **北京华大智宝电子系统** | **[研发工程师（Java)_云创_产品方案部](https://jinliqiuzhi.com/jobs/1182833.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-30 | — |
 | ↳ | **[后台开发工程师_智宝_数字安全事业部](https://jinliqiuzhi.com/jobs/1182826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-30 | — |
@@ -131,17 +137,17 @@
 | **北自所科技发展** | **[工业调度系统开发工程师](https://jinliqiuzhi.com/jobs/1165879.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-23 | — |
 | ↳ | **[工业调度系统开发工程师](https://jinliqiuzhi.com/jobs/1165674.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 北京 | 2026-11-23 | — |
 | **深圳市科皓信息技术** | **[java开发工程师](https://jinliqiuzhi.com/jobs/1163493.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 南昌 | 2026-11-23 | — |
-| **北京其然科技** | **[C#开发工程师](https://jinliqiuzhi.com/jobs/1162590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91)** | 保定 | 2026-11-22 | — |
 
 ## 前端/移动开发
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中远海运** | **[引擎开发工程师](https://jinliqiuzhi.com/jobs/1217287.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 广州、深圳 | 2026-12-21 | — |
 | **上海振华重工** | **[2027届校招研究总院科技研发岗（动力学仿真方向）](https://jinliqiuzhi.com/jobs/1216304.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-18 | — |
-| **央视频融媒体发展** | **[新媒体技术1人](https://jinliqiuzhi.com/jobs/1216950.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-18 | — |
 | **小鹏汽车** | **[【27届校招】Android开发工程师（海外业务方向）](https://jinliqiuzhi.com/jobs/1215620.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 香港 | 2026-12-18 | — |
 | ↳ | **[【27届校招】Android开发工程师（海外业务方向）](https://jinliqiuzhi.com/jobs/1215615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 香港 | 2026-12-18 | — |
 | **阿里巴巴** | **[客户端AI研发工程师](https://jinliqiuzhi.com/jobs/1215709.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 杭州 | 2026-12-18 | — |
+| **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-软件开发（前端开发）A000IK](https://jinliqiuzhi.com/jobs/1209276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 宜宾 | 2026-12-15 | — |
 | **北京神舟航天软件技术** | **[前端开发工程师-2027校园招聘(J10264)](https://jinliqiuzhi.com/jobs/1199290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-09 | — |
 | **厦门点触科技** | **[27届校招-AI应用工程师-移动开发方向](https://jinliqiuzhi.com/jobs/1198613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 厦门 | 2026-12-08 | — |
 | **中国联通** | **[多媒体交互开发工程师](https://jinliqiuzhi.com/jobs/1192140.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%89%8D%E7%AB%AF%2F%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-04 | — |
